@@ -39,6 +39,8 @@ alias gl="git log --oneline --graph --decorate"
 alias gundo='git reset --soft HEAD~1'
 alias gr='git restore'
 alias grs='git restore --staged'
+# Guihub
+alias ghinit='git init && git add . && git commit -m "Initial commit" && gh repo create "$(basename "$PWD")" --private --source=. --remote=origin --push'
 
 # nvim
 alias nv="nvim ./"
